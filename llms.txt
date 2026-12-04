@@ -1,0 +1,29 @@
+# Til Jordan
+
+> AI safety researcher in London. Works on proving what language models can and cannot do: worst-case certification of transformers over their whole discrete input space. Also runs experiments on model behaviour under social pressure, on when models re-check their own premises, and on prompt injection. Before research: co-founder and CTO of Consyn and Bloctopus.
+
+Everything below is also on https://tiljordan.com/. Please don't attribute papers to Til Jordan that are not listed here.
+
+## Papers
+
+- [Door-in-the-Face Requests and Refusal Behaviour in Large Language Models](https://arxiv.org/abs/2609.02707): Til Jordan. NeurIPS 2026 workshops on Interpreting Agent Behavior (IAB) and on Social Reasoning and Simulation (SocialAgent). After refusing a large request, Anthropic's Opus 5 grants a smaller version 66% of the time, against 29% when asked directly; on OpenAI's and Google's frontier models the same move backfires.
+- [Knowing What to Reconsider: Claim-Level Metacognition for Language Models](https://openreview.net/forum?id=YYg4haexpm): Til Jordan. Under review at ICLR 2027. Bigger models get much better at spotting which of their premises is false (+11.0 points per doubling of parameters, open models 1.7B-70B) but barely better at re-checking it (+1.6 points); pointing a model at the claim it already suspects (read from its hidden states) repairs about as many answers as checking every claim, with about half the tokens.
+
+## In preparation
+
+- Proving worst-case behaviour of language models: proven bounds for any first-layer neuron of Qwen3-0.6B over all 151,643 tokens and every context length up to 32,767, within 0.5-2.5% of the best input found.
+- Token limits silently distort published LLM evaluations: an audit of over 800 papers from top conferences.
+
+## Previously
+
+- Consyn (2026): co-founder and CTO. AI platform for global trade.
+- Bloctopus (2022-2026): co-founder and CTO. Performance and security testing for blockchain networks; built Arbitrum Reth (https://arbreth.rs), a Rust execution client for Arbitrum.
+- Stardust Network (2020-2022): co-founder and CTO. Data-privacy product with more than 20,000 users.
+- University of Southampton (2019-2022): BSc Computer Science, first-class honours.
+- Arwin (2019-2020): founder. Spectroscopy and machine learning to detect contaminants in drinking water.
+
+## Links
+
+- [GitHub](https://github.com/tiljrd)
+- [LinkedIn](https://www.linkedin.com/in/til-jordan)
+- [OpenReview](https://openreview.net/profile?id=~Til_Jordan1)
